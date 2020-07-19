@@ -18,8 +18,8 @@
 | title  | string  | unique, indexed, not null |
 | description | string  | not null |
 | duration | integer  | not null |
-| perk_id | integer | not null |
-| user_id | integer | not null |
+| perk_id | integer | indexed, not null |
+| user_id | integer | indexed, not null |
 | individual? | boolean | |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |

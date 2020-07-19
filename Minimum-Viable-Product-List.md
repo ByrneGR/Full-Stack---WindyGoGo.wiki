@@ -1,37 +1,21 @@
+Indiegoogoo (name pending) is an Indiegogo clone and offers crowdfunding services for individuals, businesses and charities. Users can create campaigns to raise money to fund their own projects, products and services. Other users can contribute money to these campaigns and often receive perks in return for their financial support.
+
 1. App hosted on [Heroku](https://www.heroku.com/home)
 2. README with production details
-3. New account creation, login, and guest/demo login
-* Email/Password
+3. Account creation, login and guest login access
+* Frontend and Backend auth implemented
+* Email/Password as the two required fields
 
 4. Profiles
 * Users have public profiles that include the amount of campaigns, comments, and contributions
 * Profile picture
 
 5. Campaigns
-* Users can create campaigns to fundraise for their projects
-* Campaign Creation form questions include
--Individual or Business/Nonprofit 
--Location
--Currency
--Title
--Campaign story/description
--Image
--Duration
--Perks/Rewards (links to separate feature)
+* Users can create campaigns to fundraise their projects
+* Users can create perks (next section)
 
 6.Perks/Rewards
 * Users who have created a campaign can create perks to incentivize other users to give money
-*Perk creation form questions include
--Visible/Hidden
--Price - amount of money required to receive the perk
--Retail Price (% off)
--Title
--Included items
--Description
--Perk Image
--Quantity Available
--Estimated delivery date
--Shipping included?
 
 7.Contributions
 * Users can contribute money to campaigns that they desire

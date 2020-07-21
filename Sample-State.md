@@ -1,9 +1,9 @@
 
 
   entities: 
-{
+       {
     users: 
-{
+      {
       1: {
         id: 1,
         email: "gbaby@gmail.com",
@@ -42,16 +42,6 @@
   },
 
 
-  ui: {
-   tbd
-  },
-
-
-  errors: 
-{
-    tbd
-  },
-
-  session: 
-tbd
-}
+  ui: tbd
+  errors:tbd
+  session: tbd

@@ -1,4 +1,5 @@
 {
+
   entities: {
     users: {
       1: {
@@ -41,8 +42,11 @@
   ui: {
    tbd
   },
+
+
   errors: {
     tbd
   },
+
   session: tbd
 }

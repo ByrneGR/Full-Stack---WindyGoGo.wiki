@@ -47,9 +47,11 @@
   },
 
 
-  errors: {
+  errors: 
+{
     tbd
   },
 
-  session: tbd
+  session: 
+tbd
 }

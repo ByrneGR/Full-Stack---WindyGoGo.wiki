@@ -13,6 +13,8 @@
         campaigns_created: "Kitten Mittens"
         campaigns_funded: "Dog Shoes",
       },
+
+
     campaigns: {
       18: {
         id: 18,
@@ -21,6 +23,8 @@
         duration: 30 days, 
         perk_id: 94, 
         image_url: "https://data.whicdn.com/images/7322777/original.jpg"
+
+
     perks: {
       94: {
         id: 94,
@@ -32,6 +36,8 @@
         campaign_id: 18      
     },
   },
+
+
   ui: {
    tbd
   },

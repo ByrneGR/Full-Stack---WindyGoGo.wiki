@@ -7,7 +7,8 @@
         email: "gbaby@gmail.com",
         campaigns_created: "Dog Shoes", "Kettle Corn for Dummies", "Dragon Ball Z Replicas", "Cheese-flavored Chap Stick"
         campaigns_funded: null
-      },
+      }
+
       2: {
         id: 2,
         email: "byrningfire@hotmail.com",

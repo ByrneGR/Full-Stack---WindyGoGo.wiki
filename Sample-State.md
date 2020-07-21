@@ -41,7 +41,6 @@
     },
   },
 
-
-  ui: tbd
-  errors:tbd
-  session: tbd
+    ui: tbd
+    errors:tbd
+    session: tbd

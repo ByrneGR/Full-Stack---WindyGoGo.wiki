@@ -39,7 +39,7 @@
         quantity_available: 25
         campaign_id: 18      
     },
-  },
+    },
 
     ui: tbd
     errors:tbd

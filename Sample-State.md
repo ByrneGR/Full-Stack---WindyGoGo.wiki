@@ -1,4 +1,4 @@
-{
+
 
   entities: {
     users: {
@@ -12,8 +12,8 @@
         id: 2,
         email: "byrningfire@hotmail.com",
         campaigns_created: "Kitten Mittens"
-        campaigns_funded: "Dog Shoes",
-      },
+        campaigns_funded: "Dog Shoes"
+      }
 
 
     campaigns: {

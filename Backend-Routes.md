@@ -2,13 +2,6 @@
 * GET StaticPagesController#root
 
 ## **API**
-**Users**
-* Post /api/users - Signup as a new user
-* Get /api/user/:id - Obtain all of that user's saved information for populating in profile
-
-**Session**
-* Post /api/session - log in user
-* Delete /api/session - log out user
 
 **Campaigns**
 * Post /api/campaigns - Create new campaign
@@ -26,4 +19,12 @@
 **Payments?**
 * New /api/campaign/:id/payments - Enter payment information page
 * Post /api/payments - Make payment
+
+**Users**
+* Post /api/users - Signup as a new user
+* Get /api/user/:id - Obtain all of that user's saved information for populating in profile
+
+**Session**
+* Post /api/session - log in user
+* Delete /api/session - log out user
 

@@ -1,11 +1,11 @@
 *Root
- *App
-   *Header bar
-   *Main component
-     *Recently Viewed Campaigns
-     *Categories
-     *From the Journal
-   *Footer bar
+  *App
+    *Header bar
+    *Main component
+      *Recently Viewed Campaigns
+      *Categories
+      *From the Journal
+    *Footer bar
 
 Front end routes
 * / 

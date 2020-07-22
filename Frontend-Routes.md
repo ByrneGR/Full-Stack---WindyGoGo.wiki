@@ -8,13 +8,11 @@
     * Footer bar
 
 
-
-Front end routes
-* / 
- * Homepage
-* Login Modal - no link change (LoginForm Component)
-* Signup Modal - no link change - ajax request? (SignupForm Component)
-* /explore
- *CampaignIndex
-* 
+* Front end routes
+    *  / 
+        * Homepage
+    * Login Modal - no link change (LoginForm Component)
+    * Signup Modal - no link change - ajax request? (SignupForm Component)
+    * /explore
+        * CampaignIndex
 
